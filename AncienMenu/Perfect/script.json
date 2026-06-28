@@ -1,0 +1,64 @@
+{
+  "scripts": [
+    {
+      "id": "aimbot_pro",
+      "name": "Aimbot Pro",
+      "version": "1.4.2",
+      "description": "Aimbot avancé avec FOV configurable, smooth aim, et détection automatique des équipes. Compatible avec tous les jeux FPS.",
+      "image": "https://i.imgur.com/example1.png",
+      "category": "Combat",
+      "entry": "main.lua",
+      "download": "https://votre-serveur.com/scripts/aimbot_pro.zip"
+    },
+    {
+      "id": "esp_wallhack",
+      "name": "ESP Wallhack",
+      "version": "2.1.0",
+      "description": "Visualisez les joueurs à travers les murs avec des boxes personnalisables, tracers, et affichage de la distance.",
+      "image": "https://i.imgur.com/example2.png",
+      "category": "Visual",
+      "entry": "init.lua",
+      "download": "https://votre-serveur.com/scripts/esp_wallhack.zip"
+    },
+    {
+      "id": "speed_fly",
+      "name": "Speed & Fly Hack",
+      "version": "3.0.1",
+      "description": "Déplacez-vous à vitesse surhumaine ou volez librement dans n'importe quel jeu. Contrôles personnalisables.",
+      "image": "https://i.imgur.com/example3.png",
+      "category": "Movement",
+      "entry": "movement.lua",
+      "download": "https://votre-serveur.com/scripts/speed_fly.zip"
+    },
+    {
+      "id": "auto_farm",
+      "name": "Auto Farm Ultimate",
+      "version": "1.8.5",
+      "description": "Automatisez la collecte de ressources, XP et monnaie dans vos jeux préférés. Configuration par jeu.",
+      "image": "https://i.imgur.com/example4.png",
+      "category": "Automation",
+      "entry": "farm.lua",
+      "download": "https://votre-serveur.com/scripts/auto_farm.zip"
+    },
+    {
+      "id": "infinite_jump",
+      "name": "Infinite Jump",
+      "version": "1.2.0",
+      "description": "Sautez infiniment pour atteindre n'importe quelle hauteur. Fonctionne dans 99% des jeux.",
+      "image": "https://i.imgur.com/example5.png",
+      "category": "Movement",
+      "entry": "jump.lua",
+      "download": "https://votre-serveur.com/scripts/infinite_jump.zip"
+    },
+    {
+      "id": "silent_aim",
+      "name": "Silent Aim",
+      "version": "2.3.1",
+      "description": "Visez automatiquement sans que votre caméra ne bouge. Indétectable et ultra précis.",
+      "image": "https://i.imgur.com/example6.png",
+      "category": "Combat",
+      "entry": "silent.lua",
+      "download": "https://votre-serveur.com/scripts/silent_aim.zip"
+    }
+  ]
+}
